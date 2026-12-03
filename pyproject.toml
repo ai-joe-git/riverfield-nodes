@@ -1,0 +1,16 @@
+[project]
+name = "riverfield-nodes"
+description = "Timeline builders for the MiniMax H3 Material Planner and the LTX 2.5 Director, a DWD segment sampler for the pi-Flow Director, a Gemma 4 attention fix for ROCm, and a chunked ESRGAN video upscaler."
+version = "1.0.0"
+license = { text = "MIT" }
+dependencies = ["ffmpeg-python"]
+dynamic = []
+
+[project.urls]
+Repository = "https://github.com/ai-joe-git/riverfield-nodes"
+
+[tool.comfy]
+PublisherId = "ai-joe-git"
+DisplayName = "RiverField"
+Icon = ""
+includes = []
